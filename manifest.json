@@ -2,7 +2,7 @@
   "name": "List Tracker",
   "short_name": "Lists",
   "description": "Checklists for trips, gatherings, shopping and more.",
-  "start_url": "list_tracker.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
